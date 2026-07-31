@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragqa"
+version = "0.1.0"
+description = "A small, dependency-light Retrieval-Augmented Q&A engine with a FastAPI service and an optional LLM generator."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ritesh Mamidi" }]
+keywords = ["rag", "retrieval", "question-answering", "tf-idf", "llm", "fastapi"]
+dependencies = []
+
+[project.optional-dependencies]
+api = ["fastapi>=0.100", "uvicorn>=0.23", "pydantic>=2.0"]
+dev = ["pytest>=7.0", "fastapi>=0.100", "uvicorn>=0.23", "pydantic>=2.0", "httpx>=0.24"]
+
+[tool.setuptools.packages.find]
+include = ["ragqa*"]
